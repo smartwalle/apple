@@ -92,6 +92,9 @@ type Transaction struct {
 	Storefront                  string             `json:"storefront"`
 	StorefrontId                string             `json:"storefrontId"`
 	TransactionReason           string             `json:"transactionReason"`
+	Currency                    string             `json:"currency"`
+	Price                       int64              `json:"price"`
+	OfferDiscountType           string             `json:"offerDiscountType"`
 }
 
 type SignedRenewal string
@@ -133,4 +136,7 @@ type Renewal struct {
 	RecentSubscriptionStartDate int64           `json:"recentSubscriptionStartDate"`
 	RenewalDate                 int64           `json:"renewalDate"`
 	SignedDate                  int64           `json:"signedDate"`
+	Currency                    string          `json:"currency"`
+	RenewalPrice                int64           `json:"renewalPrice"`
+	OfferDiscountType           string          `json:"offerDiscountType"`
 }
